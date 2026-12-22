@@ -1,3 +1,5 @@
+<p align="center"><img src="bilder/symbol.png" width="160" alt="Divinus Capture"></p>
+
 # Divinus Capture
 
 Divinus Capture nimmt deine Spiele auf. Es läuft leise im Hintergrund und hält die letzten Minuten bereit. Drückst du die Taste, wird daraus ein Clip.
